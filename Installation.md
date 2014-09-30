@@ -1,7 +1,7 @@
 For work MTEX 3.3.2 patched version is needed. Patch attached.
 
 ### Installation procedure:
-1. Run Matlab with administrator right.
+1. Run Matlab with administrator rights.
 2. Install MTEX 3.3.2 and patch it.
 3. Rename or remove 'startup.m' script in MTEX root folder.
 4. Extract EBSDAM to folder and change Matlab current folder on this folder.
