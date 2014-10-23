@@ -8,3 +8,12 @@ For work MTEX 3.3.2 patched version is needed. Patch attached.
 5. Run 'startup_ebsdam.m' script.
 6. Setup working directories. Edit 'EBSDAM_settings.m' or run 'setupWorkDirs.m'.
 7. Run 'check_ebsdam.m' to check settings
+
+### Uninstalation procedure:
+1. Run Matlab with administrator rights.
+2. Run startup_ebsdam('uninstall') at ebsdam root folder
+
+### Reinstallation procedure:
+1. Run Matlab with administrator rights.
+2. Uninstall previous version at first.
+2. Install new version
