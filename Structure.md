@@ -1,4 +1,4 @@
-- Manager part
+- Control part
  - Sample loading system
  - Scripting system
  - Report system
@@ -6,6 +6,3 @@
  - EBSD data simulation
  - EBSD data modification
  - EBSD data analysis
-  - Grain size
-  - Variant selection at transformation in steel
-  - Lattice curvature 
