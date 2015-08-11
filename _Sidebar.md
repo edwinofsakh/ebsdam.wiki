@@ -1,4 +1,4 @@
-* [Introduction](Introduction)
+* [Description](Description)
 * [Installation](Installation)
 * Start to work:
  * [Load data](Load-data)
