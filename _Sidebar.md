@@ -1,7 +1,7 @@
 * [Welcome](Welcome)
 * [Introduction](Introduction)
 * [Installation](Installation)
-* Start work
+* Start to work:
  * [Load data](Load-data)
  * [Write script](Write-script)
-* All features
+* [Features](Features)
