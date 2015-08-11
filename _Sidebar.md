@@ -1,4 +1,3 @@
-* [Welcome](welcome)
-* Introduction
- * Test
-    * test
+* [Welcome](Welcome)
+* [Introduction](Introduction)
+* [Installation](Installation)
