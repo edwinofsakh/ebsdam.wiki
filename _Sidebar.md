@@ -1,4 +1,3 @@
-* [Welcome](Welcome)
 * [Introduction](Introduction)
 * [Installation](Installation)
 * Start to work:
