@@ -1,4 +1,6 @@
-For work MTEX 3.3.2 patched version is needed. Patch attached.
+EBSDAM requires a patched MTEX version 3.3.2. The patch is attached!
+
+If you have a previous version, unistall it first!
 
 ### Installation procedure:
 1. Run Matlab with administrator rights.
@@ -17,4 +19,4 @@ For work MTEX 3.3.2 patched version is needed. Patch attached.
 ### Reinstallation procedure:
 1. Run Matlab with administrator rights.
 2. Uninstall previous version at first.
-2. Install new version
+2. Install new version.
