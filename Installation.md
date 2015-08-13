@@ -43,11 +43,11 @@ Example of 'EBSDAM_settings.m':
     setpref('ebsdam','maxProbParents', 2000);
 
 Description:
-`'data_dir'` - directory with EBSD data file for samples (see 'Load data' page)
-`'output_dir'` - directory for output information: reports, figures
-`'cache_dir'` - dirctory for cache file of EBSD data (see 'Caching' page)
-`'doc_dir'` - 
+`'data_dir'` - directory with EBSD data file for samples (see 'Load data' page)    
+`'output_dir'` - directory for output information: reports, figures    
+`'cache_dir'` - directory for cache file of EBSD data (see 'Caching' page)    
+`'doc_dir'` - directory for documents (not used now)    
 
-`'caching'` - turn on/off caching (see 'Caching' page)
-`'saveResult'` - save results (outputs) to disk (see 'Save result' page)
-`'maxProbParents'` - limit the number of probable parents in findParent (depend on system memory)
+`'caching'` - turn on/off caching (see 'Caching' page)    
+`'saveResult'` - save results (outputs) to disk (see 'Save result' page)    
+`'maxProbParents'` - limit the number of probable parents in findParent (depend on system memory)    
