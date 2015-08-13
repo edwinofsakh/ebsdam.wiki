@@ -42,7 +42,7 @@ Example of 'EBSDAM_settings.m':
     setpref('ebsdam','saveResult', 1);
     setpref('ebsdam','maxProbParents', 2000);
 
-Description:
+Description:    
 `'data_dir'` - directory with EBSD data file for samples (see 'Load data' page)    
 `'output_dir'` - directory for output information: reports, figures    
 `'cache_dir'` - directory for cache file of EBSD data (see 'Caching' page)    
