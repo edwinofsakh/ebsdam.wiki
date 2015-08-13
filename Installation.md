@@ -2,10 +2,10 @@ EBSDAM requires a patched MTEX version 3.3.2. The patch is attached!
 
 If you have a previous version, unistall it first!
 
-[Installation procedure](Installation#installation-procedure)
-[Uninstalation procedure](Installation#uninstallation-procedure)
-[Reinstallation procedure](Installation#reinstallation-procedure)
-[Manual setup of working directories](Installation#manual-setup-of-working-directories)
+[Installation procedure](Installation#installation-procedure)    
+[Uninstalation procedure](Installation#uninstallation-procedure)    
+[Reinstallation procedure](Installation#reinstallation-procedure)    
+[Manual setup of working directories](Installation#manual-setup-of-working-directories)    
 
 ### Installation procedure:
 1. Run Matlab with administrator rights.
