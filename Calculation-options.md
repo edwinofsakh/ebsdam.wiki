@@ -1,4 +1,4 @@
-## viewMaps
+### viewMaps
 This module plots orientation maps, pole figures, IPF and ODF section.
 
 Job list:
