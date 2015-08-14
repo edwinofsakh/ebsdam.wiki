@@ -1,0 +1,1 @@
+Sometimes grain determination may fell down with long error text. The cause of problem is not found. Cropping of sample usually 
