@@ -12,7 +12,7 @@
  * [viewGrains](viewGrains)
  * [viewParent](viewParent)
  * [viewSize](viewSize)
-* [Features](Features)
+* Features
  * [Caching](Caching)
  * [Save results](Save-results)
 * Troubleshooting
