@@ -13,8 +13,8 @@
  * [viewParent](viewParent)
  * [viewSize](viewSize)
 * [Features](Features)
- * Caching
- * Save Result
+ * [Caching](Caching)
+ * [Save results](Save-results)
 * Troubleshooting
- * Out of memory
- * Bad grain reconstruction
+ * [Out of memory](Out-of-memory)
+ * [Bad grain reconstruction](Bad-grain-reconstruction)
