@@ -18,7 +18,7 @@ Plot phases map and polefigures for each phases.
 ### viewGrains
 View information about grain structure of EBSD. The grain detection is needed.
 
-Job list:
+Job list:    
 Grains maps
 * doGrainsMap
 * doGrainsMapAll
