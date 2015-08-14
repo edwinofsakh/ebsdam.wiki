@@ -1,12 +1,11 @@
 ## viewMaps
 This module plots orientation maps, pole figures, IPF and ODF section.
 
-Options:
-* **'doRgnMap'** mark region on full map
-* **'doOriMap'** plot orientation maps for X, Y and Z direction
-* **'doPoleMap'** plot pole figure
-* **'doODF'** calculate ODF plot ipdf and ODF section phi2 = 45*degree
-    *  **'calcKernel'** calculate kernel else use kernel('de la Vallee Poussin','HALFWIDTH',6*degree);
+Job list:
+* 'doRgnMap'
+* 'doOriMap'
+* 'doPoleMap'
+* 'doODF'
 
 **'doODF'** – change sample symmetry to '222'.
 
@@ -19,6 +18,7 @@ Plot phases map and polefigures for each phases.
 ### viewGrains
 View information about grain structure of EBSD. The grain detection is needed.
 
+Job list:
 Grains maps
 * doGrainsMap
 * doGrainsMapAll
@@ -51,7 +51,10 @@ Others
 * doPlotTwin
 
 ### viewOR
+Find optimal orientation relationship from stell sample after polymorphic transformation
 
 ### viewSizes
+Determine size of grains
 
 ### viewParent
+Determine prior austenite grains map
