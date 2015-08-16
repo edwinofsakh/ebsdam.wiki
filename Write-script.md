@@ -13,7 +13,7 @@ In script file you must:
 2. Describe jobs and set its parameters
 3. Organise chain (setup output)
 
-More information about jobs you may gind in Jobs list section).
+More information about jobs you may gind in 'Jobs list' section).
 
 Command `viewSamples()` start calculation with defined parameters. It has output parameters which can be used in next calculation.
 
