@@ -1,16 +1,20 @@
+All calculation combine by group in files: viewMaps, viewProps, viewPhases, viewGrains, viewOR, viewSizes, viewParent. You may call it from script usinf tasklist (set jobs and jobs parameters).
+
+On this page collect all jobs for detail information see corresponding page.
+
 ### viewMaps
 This module plots orientation maps, pole figures, IPF and ODF section.
+To call this module from script add "'doMaps', varMaps" to tasklist. In 'varMaps' define subjobs, for example: `varMaps = {'dOriMap' ,1, 'doPoleMap', 1}.
 
-Job list:
+Subjobs list:
 * 'doRgnMap'
 * 'doOriMap'
 * 'doPoleMap'
 * 'doODF'
 
-**'doODF'** – change sample symmetry to '222'.
-
-### viewProps
+### viewProps - 'doProps'
 Plot map and histogram for properties like image quality (IQ), (CI), etc.
+To call this module from script add "'doPropss', 1" to tasklist.
 
 ### viewPhases
 Plot phases map and polefigures for each phases.
