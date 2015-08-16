@@ -4,7 +4,7 @@
 * Start to work:
  * [Load data](Load-data)
  * [Write script](Write-script)
-* [Jobs-list](Jobs-list)
+* [Jobs list](Jobs-list)
  * [Maps](Modules-Maps)
  * [Props](Modules-Props)
  * [Phases](Modules-Phases)
