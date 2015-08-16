@@ -48,7 +48,7 @@ Example:
     tasklist = { 'doMaps', MapVars, 'doProps', 0};
 
 ---
-# Organise calculation
+###Organise calculation
 
 After all preparation calculation started. You may create some chain of calculation (see example).
 Output of 'viewSamples' sort by region. Function 'combineParamsByRegions' allow cobmine parameter for different region.
