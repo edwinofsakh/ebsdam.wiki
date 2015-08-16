@@ -43,7 +43,7 @@ Example:
 
 ###Jobs description
 
-Full list of jobs and jobs parameters you can find in section Jobs list.
+Full list of jobs and jobs parameters you can find in section 'Jobs list'. Some options for calculation can by setting though 'varargin'
 
 In script you must create 'tasklist'.
 
