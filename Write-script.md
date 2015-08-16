@@ -14,7 +14,7 @@ Job is part of calculation. For some jobs parameters may be set (see pages in Ca
 
 Command 'viewSamples' start calculation with defined parameters. It has output parameters which can be used in next calculation.
 
----
+
 ###Region description
 
 The size of next 4 arrays must be same. It describe region which will be processing.
@@ -35,7 +35,7 @@ Example:
     regxy   = {[0,0, 50,50], [50,0, 50,50], 0};
     skip    = {       0,         1,         0};
 
----
+
 ###Jobs description
 
 Full list of jobs and jobs parameters you can find in section Calculation options.
@@ -47,7 +47,7 @@ Example:
     MapVars = {'doOriMap', 1, 'doPoleMap', 1};
     tasklist = { 'doMaps', MapVars, 'doProps', 0};
 
----
+
 ###Organise calculation
 
 After all preparation calculation started. You may create some chain of calculation (see example).
