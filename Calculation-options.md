@@ -1,25 +1,25 @@
-All calculation combine by group in files: viewMaps, viewProps, viewPhases, viewGrains, viewOR, viewSizes, viewParent. You may call it from script usinf tasklist (set jobs and jobs parameters).
+All calculation combine by group in module: Maps, Props, Phases, Grains, OR, Sizes, Parent. You may call it from script usinf tasklist (set jobs and jobs parameters).
 
 On this page collect all jobs for detail information see corresponding page.
 
-### viewMaps
+To call module from script add `'do\*\*\*', params` to 'tasklist' variables, where \*\*\* is the module, 'params' is parameters of jobs (0, 1, options or subjobs).
+
+### Module - Maps
 This module plots orientation maps, pole figures, IPF and ODF section.
-To call this module from script add "'doMaps', varMaps" to tasklist. In 'varMaps' define subjobs, for example: `varMaps = {'dOriMap' ,1, 'doPoleMap', 1}.
 
 Subjobs list:
-* 'doRgnMap'
-* 'doOriMap'
-* 'doPoleMap'
-* 'doODF'
+* doRgnMap
+* doOriMap
+* doPoleMap
+* doODF
 
-### viewProps - 'doProps'
+### Module - Props (Properties)
 Plot map and histogram for properties like image quality (IQ), (CI), etc.
-To call this module from script add "'doPropss', 1" to tasklist.
 
-### viewPhases
+### Module - Phases
 Plot phases map and polefigures for each phases.
 
-### viewGrains
+### Module - Grains
 View information about grain structure of EBSD. The grain detection is needed.
 
 Job list:    
@@ -54,11 +54,11 @@ Others
 * doPlotKAM
 * doPlotTwin
 
-### viewOR
+### Module - OR (Orientation relation)
 Find optimal orientation relationship from stell sample after polymorphic transformation
 
-### viewSizes
+### Module - Sizes
 Determine size of grains
 
-### viewParent
+### Module - Parent
 Determine prior austenite grains map
