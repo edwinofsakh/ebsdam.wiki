@@ -60,7 +60,7 @@ Output of 'viewSamples' sort by region. Function 'combineParamsByRegions' allow 
 
 Example:
 
-    MapVars = {'doOriMap', 1, 'doPoleMap', 1};
+    MapVars = {'doOriMap', 1, 'doPoleMap', 0};
     tasklist = { 'doMaps', MapVars, 'doProps', 0};
     viewSamples( samples, regions, regxy, skip, tasklist, varargin{:});
 
