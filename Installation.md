@@ -30,6 +30,7 @@ If you have a previous version, unistall it first!
 ### Manual setup of working directories:
 You can setup working directories manual (instead of run 'ui\setupWorkDirs.m').
 You must file 'EBSDAM_settings.m' in EBSDAM root directory and set some preferences.
+After run `create_test_sample`.
 
 Example of 'EBSDAM_settings.m':
 
