@@ -64,7 +64,7 @@ Example:
     tasklist = { 'doMaps', MapVars, 'doProps', 0};
     viewSamples( samples, regions, regxy, skip, tasklist, varargin{:});
 
-    tasklist = {'doOR', 1};
+    tasklist = {'doOR', {'continue', [25.50 7.52 20.50]*degree, 'freeSearch'}};
     out = viewSamples( samples, regions, regxy, skip, tasklist, varargin{:});
     out1 = combineParamsByRegions(out);
     varargin1 = [varargin, out1];
