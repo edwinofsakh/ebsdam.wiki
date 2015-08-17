@@ -1,7 +1,7 @@
 ### doRgnMap
 Mark region on full map
 
-![test](http://cs625717.vk.me/v625717444/448f5/wNSIUDJ93c8.jpg)
+![Marked region](http://cs625717.vk.me/v625717444/449c5/pBg530UwfWk.jpg)
 
 ### doOriMap
 Plot orientation maps for X, Y and Z direction
