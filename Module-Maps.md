@@ -4,12 +4,17 @@ Mark region on full map
 ![Marked region](http://cs625717.vk.me/v625717444/449c5/pBg530UwfWk.jpg)
 
 ### doOriMap
-Plot orientation maps for X, Y and Z direction
+Plot orientation maps for X, Y and Z direction. Coloring according to IPF.
+
+Parameters:
+*  **'vectors'** directions for IPF colormap (defualt value [xvector, yvector, zvector])
+*  **'vnames'**  name for vectors (defualt value ['X','Y','Z'])
 
 ![Orientation map](http://cs625717.vk.me/v625717444/449da/K2luTKinOHI.jpg)
 
 ### doPoleMap
 Plot pole figure and inverse pole figure
+
 
 ![Original pole figure](http://cs625717.vk.me/v625717444/449e8/j6W69Tk70GM.jpg)
 ![Original inverse pole figure](http://cs625717.vk.me/v625717444/449d3/2vq0nykc5dE.jpg)
