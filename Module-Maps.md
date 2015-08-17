@@ -1,6 +1,8 @@
 ### doRgnMap
 Mark region on full map
 
+![test](http://cs625717.vk.me/v625717444/448f5/wNSIUDJ93c8.jpg)
+
 ### doOriMap
 Plot orientation maps for X, Y and Z direction
 
