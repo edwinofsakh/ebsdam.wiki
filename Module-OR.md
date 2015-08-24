@@ -1,7 +1,15 @@
-Try to optimize orientation relation for sample. Used for martensitic and bainitic steel.
+This module try to optimize orientation relation for sample. It used for martensitic and bainitic steel.
 
-Tasks:
+General parameters:
 * 'meanMisorientation' - (option) use misorientation between mean grain orientation
-* 'doEpsCurve' - (task) plot epsilon curve (fraction of boundaries close to IVM for different value of epsilon)
-    * 'OR'            - (param) selected OR for calculation (see getOR, default value 'KS')
-* 'doOptimization' - (task) optimize orientation relation (for optimization parameters see optimizeOR2)
+
+
+### doEpsCurve
+plot epsilon curve (fraction of boundaries close to IVM for different value of epsilon)
+
+Parameters:
+    * 'OR' - (param) selected OR for calculation (see getOR, default value 'KS')
+
+
+### doOptimization
+optimize orientation relation (for optimization parameters see optimizeOR2)
