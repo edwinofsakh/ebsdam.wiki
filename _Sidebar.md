@@ -15,6 +15,7 @@
 * Features
  * [Caching](Caching)
  * [Save results](Save-results)
+ * [Silent plot](Silent-plot)
 * Troubleshooting
  * [Out of memory](Out-of-memory)
  * [Bad grain reconstruction](Bad-grain-reconstruction)
