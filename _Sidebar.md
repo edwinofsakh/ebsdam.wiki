@@ -16,6 +16,7 @@
  * [Caching](Caching)
  * [Save results](Save-results)
  * [Silent plot](Silent-plot)
+ * [OIM sample frame](OIM-sample-frame)
 * Troubleshooting
  * [Out of memory](Out-of-memory)
  * [Bad grain reconstruction](Bad-grain-reconstruction)
